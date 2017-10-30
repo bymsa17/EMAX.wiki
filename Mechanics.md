@@ -6,20 +6,22 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 
 ##### Barrels
 The .. world has a different kind of substances that can hinder your way. 
-* **Poison**: Watch out! If you touch this substance will lose armor.
+* **Acid**: Watch out! If you touch this substance will lose armor by corrosion.
 * **Oil**: If the darkness is hunting you make sure don't fall into this puddle.
 * **Mechanic Lubricant**: Use this speed boost to keep out the darkness, but do not fall!
 
 ###### PC CONTROLS
-**Walk** | **Jump** | **Dimensional Change** 
------------- | ------------- | -------------
-_A - D_ | _W_ | _Spacebar_
-← - → | ↑ 
+**Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
+------------ | ------------- | ------------- | ------------ | -------------
+_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ | _Spacebar_
+← - → |Alt+← - Alt+→ | ↑ |  ↑↑ 
 
-**Run** | **Double Jump** 
------------- | -------------
-_Shift+A - Shift+D_ | _WW_ |
-Alt+← - Alt+→ | ↑↑ 
+
+**Select** | **Pause** | 
+------------ | ------------ | 
+_Enter_ | _Esc_
+_Left mouse_ |
+
 ***
 
 
