@@ -15,3 +15,6 @@ To be able to return and report what happened, you must find a way out. Can you 
 
 #### GOAL
 The ultimate goal of the game is to be able to build the portal that will take you back home. For this you must collect the different pieces of this that are distributed by the different levels of the game.
+
+
+[Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
