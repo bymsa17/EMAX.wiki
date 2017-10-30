@@ -1,20 +1,20 @@
 # INDEX
 
 - [INTRODUCTION](https://github.com/bymsa17/EMAX/wiki/Introduction)
-     - Description
-     - Synopsis
-     - Gameplay
-     - Goal
+     - [Description](https://github.com/bymsa17/EMAX/wiki/Introduction#description)
+     - [Synopsis](https://github.com/bymsa17/EMAX/wiki/Introduction#synopsis)
+     - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Introduction#gameplay)
+     - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
      - Controls
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
-     - Matirius
-     - Gex
+     - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
+     - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
 - [INTERFACES](https://github.com/bymsa17/EMAX/wiki/Interface)
-     - Main menu
-     - Options
-     - Gameplay
-     - Flowchart
+     - [Main menu]()
+     - [Options]()
+     - [Gameplay]()
+     - [Flowchart]()
 - [LEVELS](https://github.com/bymsa17/EMAX/wiki/Levels)
      - Level 1
      - Level 2
@@ -23,3 +23,5 @@
      - Mechanics
      - Graphics
 - [CREDITS](https://github.com/bymsa17/EMAX/wiki/Credits)
+     - [Development Team](https://github.com/bymsa17/EMAX/wiki/Credits#development-team)
+     - [Gratitudes](https://github.com/bymsa17/EMAX/wiki/Credits#gratitudes)
