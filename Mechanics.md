@@ -10,5 +10,7 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 _A-D_ | _W_ | _Spacebar_
 ←-→ | ↑ 
 
+***
+
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
