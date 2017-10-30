@@ -8,3 +8,4 @@ His greatest achievement has resulted in a portal to the laboratory he so desire
 Our particular hero. A little robot "son" of Matirius. Very obedient and dependent that will give everything in his hands to help realize the dreams of his "father". His fears will not slow him down and will have to be brave.
 
 Once overstep the portal has its first attack of dread. He discovers that with a little effort changes momentarily of dimension and that causes that the objects are repelled due to the superdimensional force.
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
