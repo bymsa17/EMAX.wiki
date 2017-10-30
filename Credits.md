@@ -32,5 +32,7 @@ Concept artist (Scientific) and GDD-Wiki creator
 
 #### GRATITUDES
 Thanks to ...
+***
+
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
