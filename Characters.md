@@ -5,6 +5,8 @@ His greatest achievement has resulted in a portal to the laboratory he so desire
 
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/Wiki_Scient_Concept.jpg)
 
+***
+
 
 #### GEX
 Our particular hero. A little robot "son" of Matirius. Very obedient and dependent that will give everything in his hands to help realize the dreams of his "father". His fears will not slow him down and will have to be brave.
@@ -13,6 +15,8 @@ Once overstep the portal has its first attack of dread. He discovers that with a
 
 
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
+
+***
 
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
