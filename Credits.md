@@ -1,4 +1,4 @@
-##### DEVELOPMENT TEAM
+## DEVELOPMENT TEAM
 ### Xabi Llobera
 
 
