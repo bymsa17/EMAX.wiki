@@ -10,6 +10,9 @@ The .. world has a different kind of substances that can hinder your way.
 * **Oil**: If the darkness is hunting you make sure don't fall into this puddle.
 * **Mechanic Lubricant**: Use this speed boost to keep out the darkness, but do not fall!
 
+##### Portal
+In each level, you must collect a piece of the portal that will take you back home. To pick it up you just need to find them and go over.
+
 ###### PC CONTROLS
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
 ------------ | ------------- | ------------- | ------------ | -------------
