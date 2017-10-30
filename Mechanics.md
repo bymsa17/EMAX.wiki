@@ -19,7 +19,7 @@ _A - D_ | _W_ | _Spacebar_
 **Run** | **Double Jump** 
 ------------ | -------------
 _Shift+A - Shift+D_ | _WW_ |
-Shift+← - Shift+→ | ↑↑ 
+Alt+← - Alt+→ | ↑↑ 
 ***
 
 
