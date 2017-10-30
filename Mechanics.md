@@ -13,13 +13,13 @@ The .. world has a different kind of substances that can hinder your way.
 ###### PC CONTROLS
 **Walk** | **Jump** | **Dimensional Change** 
 ------------ | ------------- | -------------
-_A-D_ | _W_ | _Spacebar_
-←-→ | ↑ 
+_A - D_ | _W_ | _Spacebar_
+← - → | ↑ 
 
 **Run** | **Double Jump** 
 ------------ | -------------
-_AA-DD_ | _WW_ |
-←←-→→ | ↑↑ 
+_Shift+A - Shift+D_ | _WW_ |
+Shift+← - Shift+→ | ↑↑ 
 ***
 
 
