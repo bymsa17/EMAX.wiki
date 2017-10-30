@@ -1,7 +1,9 @@
 # INDEX
 
 - Introduction
-     - Objective
+     - Description
+     - Synopsis
+     - Gameplay
 - Mechanics
      - Controls
      - Camera
