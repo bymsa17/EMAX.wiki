@@ -1,6 +1,6 @@
 # INDEX
 
-- [Introduction](https://github.com/bymsa17/EMAX/wiki/Introduction)
+- [INTRODUCTION](https://github.com/bymsa17/EMAX/wiki/Introduction)
      - Description
      - Synopsis
      - Gameplay
