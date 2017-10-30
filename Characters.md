@@ -13,3 +13,6 @@ Once overstep the portal has its first attack of dread. He discovers that with a
 
 
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
+
+
+[Back to Index](https://github.com/bymsa17/EMAX/wiki/Index)
