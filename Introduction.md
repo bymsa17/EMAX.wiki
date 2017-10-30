@@ -1,1 +1,13 @@
-*Objective*
+#### DESCRIPTION
+Video game of platforms and puzzles 2D of PC, with possible port to mobile, of lateral scroll. 
+Simple mechanics with a unique special ability. 
+With a system of levels with incremental and consecutive difficulty.
+
+The launch is scheduled for 2018.
+
+#### SYNOPSIS
+The story begins in the Doctor's laboratory Matirius who, in his scientific outburst of creating his secret and perfect workplace, opens a portal to a somewhat curious world. To avoid being exposed to dangers he decides to send his henchman Gex, which experiences a change when landing on the other side.
+
+#### GAMEPLAY
+It is a platform game where you will have to solve some simple puzzles with objects of the environment to be able to continue your way. 
+The difficulty? The world which Dr. Matirius has created is not stable. The awful and darkest gloom lurks in this laboratory and our companion Gex.
