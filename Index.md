@@ -4,6 +4,7 @@
      - Description
      - Synopsis
      - Gameplay
+     - Goal
 - Mechanics
      - Controls
 - Characters
