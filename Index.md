@@ -7,6 +7,8 @@
 - Mechanics
      - Controls
 - Characters
+     - Matirius
+     - Gex
 - Interface
      - Main menu
      - Options
