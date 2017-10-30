@@ -12,3 +12,6 @@ The story begins in the Doctor's laboratory Matirius who, in his scientific outb
 It is a platform game where you will have to solve some simple puzzles with objects of the environment to be able to continue your way. 
 The difficulty? The world which Dr. Matirius has created is not stable. The awful and darkest gloom lurks in this laboratory and our companion Gex.
 To be able to return and report what happened, you must find a way out. Can you help him find the parts of the portal back without falling eclipsed by the black fog?
+
+#### GOAL
+The ultimate goal of the game is to be able to build the portal that will take you back home. For this you must collect the different pieces of this that are distributed by the different levels of the game.
