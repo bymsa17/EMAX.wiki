@@ -1,5 +1,6 @@
 *Level 1*
-
+[x] Random
+[ ] Something
 *Level 2*
 
 *Level 3*
