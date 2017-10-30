@@ -6,7 +6,6 @@
      - Gameplay
 - Mechanics
      - Controls
-     - Camera
 - Characters
 - Interface
      - Main menu
