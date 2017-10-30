@@ -1,24 +1,24 @@
 # INDEX
 
-- Introduction
+- [Introduction](https://github.com/bymsa17/EMAX/wiki/Introduction)
      - Description
      - Synopsis
      - Gameplay
      - Goal
-- Mechanics
+- [Mechanics](https://github.com/bymsa17/EMAX/wiki/Mechanics)
      - Controls
-- Characters
+- [Characters](https://github.com/bymsa17/EMAX/wiki/Characters)
      - Matirius
      - Gex
-- Interface
+- [Interface](https://github.com/bymsa17/EMAX/wiki/Interface)
      - Main menu
      - Options
      - Gameplay
      - Flowchart
-- Levels
+- [Levels](https://github.com/bymsa17/EMAX/wiki/Levels)
      - Level 1
      - Level 2
      - Level 3 
-- References
+- [References](https://github.com/bymsa17/EMAX/wiki/References)
      - Mechanics
      - Graphics
