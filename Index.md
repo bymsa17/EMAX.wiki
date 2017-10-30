@@ -6,7 +6,10 @@
      - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Introduction#gameplay)
      - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
-     - Controls
+     - Exposition
+     - Dimensional Change
+     - Barrels
+     - PC ontrols
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
      - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
      - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
