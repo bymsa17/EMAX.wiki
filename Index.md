@@ -22,3 +22,4 @@
 - [REFERENCES](https://github.com/bymsa17/EMAX/wiki/References)
      - Mechanics
      - Graphics
+- [CREDITS](https://github.com/bymsa17/EMAX/wiki/Credits)
