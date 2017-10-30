@@ -9,7 +9,8 @@
      - Exposition
      - Dimensional Change
      - Barrels
-     - PC ontrols
+     - Portal
+     - PC controls
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
      - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
      - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
