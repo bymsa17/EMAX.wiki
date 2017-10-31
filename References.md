@@ -12,7 +12,7 @@ En referencia a la idea:
 Las referencias máximas que tenemos respecto al concepto general de la historia son dos:
 Club Super3: Serie infantil de TV3 en su versión desde 2006 donde por invención de la antagonista los dibujos animados tuvieron que huir de su mundo hacia el humano por la desaparición del suyo.
 Don’t Starve: de Klei Entertainment lanzado el 2013. El protagonista es absorbido hacia un mundo donde sobrevivirá y luchará por huir.
-
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_DontStarve_02.jpg)
 En referencia a los apartados técnicos: 
 Geometry Dash: Del estudio RobTop Games y lanzado principalmente el 13 de agosto del 2013 para dispositivos móviles. Juego runner geométrico de scroll lateral musical. La principal inspiración es su sistema de niveles el cual incrementa la dificultad de los niveles a cada pantalla que el jugador consigue pasar. Otra característica es que no puedes seleccionar un nivel superior si no has logrado en nivel anterior, de esta manera nos aseguramos que el jugador sigue linealmente la historia del videojuego.
 
