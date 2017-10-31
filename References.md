@@ -14,7 +14,7 @@ Club Super3: Serie infantil de TV3 en su versión desde 2006 donde por invenció
 Don’t Starve: de Klei Entertainment lanzado el 2013. El protagonista es absorbido hacia un mundo donde sobrevivirá y luchará por huir.
 
 
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_DontStarve_02.jpg)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_DontStarve_02.png)
 
 ***
 
