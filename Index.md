@@ -5,6 +5,7 @@
      - [Synopsis](https://github.com/bymsa17/EMAX/wiki/Introduction#synopsis)
      - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Introduction#gameplay)
      - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
+     - Fun and Types of Player
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
      - Exposition
      - Dimensional Change
