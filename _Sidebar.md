@@ -1,2 +1,8 @@
  - [Index](Index)
  - [Introduction](Introduction)
+ - [Mechanics](Mechanics)
+ - [Characters](Characters)
+ - [Interfaces](Interfaces)
+ - [Levels](Levels)
+ - [References](References)
+ - [Credits](Credits)
