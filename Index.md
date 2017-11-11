@@ -21,6 +21,20 @@
           - Armor
           - Portal
      - Scores
+- GAMEPLAY
+     - Flow & Microflow
+     - Fundational Laws
+          - Start
+          - Pregression
+          - Ending
+     - Flow of the game
+     - Metric
+     - Feedback
+     - Levels
+          - 1
+          - 2
+          - 3
+     - Camera Sistem
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
      - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
      - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
