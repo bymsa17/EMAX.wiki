@@ -2,28 +2,40 @@
 
 - [INTRODUCTION](https://github.com/bymsa17/EMAX/wiki/Introduction)
      - [Description](https://github.com/bymsa17/EMAX/wiki/Introduction#description)
+     - General Characteristics
      - [Synopsis](https://github.com/bymsa17/EMAX/wiki/Introduction#synopsis)
      - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Introduction#gameplay)
      - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
      - Fun and Types of Player
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
-     - Exposition
-     - Dimensional Change
-     - Barrels
-     - Portal
-     - PC controls
+     - Controls
+          - Basic controls
+          - Dimensional Change
+          - PC controls
+          - XBox controller
+     - Power Ups
+          - 1
+          - 2
+          - 3
+     - Items
+          - Armor
+          - Portal
+     - Scores
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
      - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
      - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
 - [INTERFACES](https://github.com/bymsa17/EMAX/wiki/Interface)
      - [Main menu]()
      - [Options]()
+     - World
      - [Gameplay]()
-     - [Flowchart]()
-- [LEVELS](https://github.com/bymsa17/EMAX/wiki/Levels)
-     - Level 1
-     - Level 2
-     - Level 3 
+- [Design](https://github.com/bymsa17/EMAX/wiki/Levels)
+     - Level Design
+     - Sound Design
+     - Fx Design 
+     - Character Design
+     - Props Design
+     - Flowchart
 - [REFERENCES](https://github.com/bymsa17/EMAX/wiki/References)
      - Mechanics
      - Graphics
