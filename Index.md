@@ -29,7 +29,7 @@
      - [Options]()
      - World
      - [Gameplay]()
-- [Design](https://github.com/bymsa17/EMAX/wiki/Levels)
+- [DESIGN](https://github.com/bymsa17/EMAX/wiki/Levels)
      - Level Design
      - Sound Design
      - Fx Design 
