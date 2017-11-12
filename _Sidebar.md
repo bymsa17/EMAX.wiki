@@ -15,9 +15,7 @@
           - PC 
           - XBox controller
      - Power Ups
-          - 1
-          - 2
-          - 3
+          - Barrels
      - Items
           - Armor
           - Portal
