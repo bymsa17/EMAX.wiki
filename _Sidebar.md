@@ -1,7 +1,7 @@
  - [Index](Index)
  - [Introduction](Introduction)
  - [Mechanics](Mechanics)
- - [Gameplay](Gamepley)
+ - [Gameplay](Gameplay)
  - [Characters](Characters)
  - [Interfaces](Interfaces)
  - [Design](Design)
