@@ -27,6 +27,16 @@ The life that you have is presented to you in the form of armor. As you lose lif
 In each level, you must collect a piece of the portal that will take you back home. To pick it up you just need to find them and go over.
 
 ****
+### Score
+In each level, you can get different achievements like time record, the piece of the portal, numbers of deaths and points.
+
+Scores vary depending on how you pass the level:
+- **Time**: Each level has a minimum design time, every second you do more will be subtracting points.
+- **Number of deaths**: For each death, you have a penalty.
+- **Uses of Dimensional Change**: Each level has, by design, a minimum number of uses of the special ability. For each time you use it more, you will subtract points.
+- **Portal piece**: The maximum score is only achieved if you collect the piece from the portal. Portal piece: The maximum score is only achieved if you collect the piece from the portal.
+
+****
 
 #### PC Controls
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
