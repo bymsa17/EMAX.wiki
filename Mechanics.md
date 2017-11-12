@@ -31,7 +31,7 @@ In each level, you must collect a piece of the portal that will take you back ho
 #### PC Controls
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
 ------------ | ------------- | ------------- | ------------ | -------------
-_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ | _Spacebar_
+_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ | _Spacebar_ or _Left mouse_
 ← - → |Alt+← - Alt+→ | ↑ |  ↑↑ 
 
 
