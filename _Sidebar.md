@@ -20,7 +20,7 @@
           - Armor
           - Portal
      - Scores
-- GAMEPLAY
+- [GAMEPLAY](https://github.com/bymsa17/EMAX/wiki/Gameplay)
      - Flow & Microflow
      - Fundational Laws
           - Start
