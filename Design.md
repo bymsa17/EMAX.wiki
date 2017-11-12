@@ -11,5 +11,4 @@ Scores vary depending on how you pass the level:
 
 
 FLOWCHART
-
-(https://github.com/EMAX/WikiRsources/flowcharts.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/flowcharts.png)
