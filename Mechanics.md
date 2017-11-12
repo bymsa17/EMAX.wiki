@@ -8,9 +8,9 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 
 ****
 
-### Power Ups
+### Power Ups & Decreasers
 #### Barrels
-The Geomex world has a different kind of substances that can hinder your way. 
+The Geomex world has a different kind of substances that can hinder or favor your way. 
 * **Acid**: Watch out! If you touch this substance will lose armor by corrosion.
 * **Oil**: If the darkness is hunting you make sure don't fall into this puddle.
 * **Mechanic Lubricant**: Use this speed boost to keep out the darkness, but do not fall!
