@@ -23,11 +23,12 @@ Concept artist (props)
 ### Albert C. Boixet
 Concept artist (Scientific) and GDD-Wiki creator
 
-* **GitHub:** https://github.com/Fokusini
-* **ArtStation:** https://www.artstation.com/fokus
-* **Twitter:** https://twitter.com/AlbertFokus
-* **Instagram:** https://www.instagram.com/fokusini/
-* **Youtube:** https://www.youtube.com/user/FokusAlbert
+* [**GitHub**] (https://github.com/Fokusini)
+* [**ArtStation**] (https://www.artstation.com/fokus)
+* [**Twitter**] (https://twitter.com/AlbertFokus)
+* [**Instagram**] (https://www.instagram.com/fokusini/)
+* [**Youtube**] (https://www.youtube.com/user/FokusAlbert)
+* **Mail**: campillo.boixet.albert@gmail.com
 ***
 
 #### GRATITUDES
