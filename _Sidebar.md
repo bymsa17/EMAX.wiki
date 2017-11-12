@@ -9,17 +9,17 @@
      - [Fun and Types of Player](https://github.com/bymsa17/EMAX/wiki/Introduction#fun-and-types-of-players)
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
      - [Mechanics](https://github.com/bymsa17/EMAX/wiki/Mechanics#mechanics)
-          - Basic controls
-          - Dimensional Change
-     - Controls
+          - [Basic controls](https://github.com/bymsa17/EMAX/wiki/Mechanics#basic)
+          - [Dimensional Change](https://github.com/bymsa17/EMAX/wiki/Mechanics#dimensional-change)
+     - [Controls](https://github.com/bymsa17/EMAX/wiki/Mechanics#controls)
           - [PC](https://github.com/bymsa17/EMAX/wiki/Mechanics#pc-controls)
           - [XBox controller](https://github.com/bymsa17/EMAX/wiki/Mechanics#xbox-controller)
      - [Power Ups & Decreasers](https://github.com/bymsa17/EMAX/wiki/Mechanics#power-ups--decreasers)
-          - Substances
-          - Bubbles
+          - [Substances](https://github.com/bymsa17/EMAX/wiki/Mechanics#substances)
+          - [Bubbles](https://github.com/bymsa17/EMAX/wiki/Mechanics#bubbles)
      - [Items](https://github.com/bymsa17/EMAX/wiki/Mechanics#items)
-          - Armor
-          - Portal
+          - [Armor](https://github.com/bymsa17/EMAX/wiki/Mechanics#armor)
+          - [Portal](https://github.com/bymsa17/EMAX/wiki/Mechanics#portal)
      - [Scores](https://github.com/bymsa17/EMAX/wiki/Mechanics#score)
 - [GAMEPLAY](https://github.com/bymsa17/EMAX/wiki/Gameplay)
      - Flow & Microflow
