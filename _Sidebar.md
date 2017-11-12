@@ -39,7 +39,7 @@
      - Character Design
      - Props Design
      - Flowchart
-- FAQ's
+- [FAQ's](https://github.com/bymsa17/EMAX/wiki/FAQ's)
 - [REFERENCES](https://github.com/bymsa17/EMAX/wiki/References)
      - Mechanics
      - Graphics
