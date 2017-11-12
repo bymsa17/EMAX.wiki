@@ -7,7 +7,7 @@ This ability has a short duration and you have to let Gex rest to be able to use
 The additional power, called Dimensional Change, consists of a momentary dimension change that repels objects with which it can interact within its radius. This ability has a short duration and you have to let Gex rest to be able to use it again.
 
 ****
-
+### Controls
 #### PC Controls
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
 ------------ | ------------- | ------------- | ------------ | -------------
