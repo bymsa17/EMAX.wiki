@@ -1,6 +1,6 @@
 ### Mechanics
 #### Basic
-The mechanics of Gex are simple: left-right side displacement, jump, double jump and special power.
+The mechanics of Geomex are simple. It has movement through the menus with the keyboard and mouse and, of corse, the basic movement of the mine character with left-right side displacement, jump and double jump.
 
 #### Dimensional Change
 This ability has a short duration and you have to let Gex rest to be able to use it again.
