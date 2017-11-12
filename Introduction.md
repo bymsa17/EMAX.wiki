@@ -32,5 +32,12 @@ The ultimate goal of the game is to be able to build the portal that will take y
 #### FUN AND TYPES OF PLAYERS
 Geomex is a focused game on the achievers player with reason to solve and advance in the different levels. Win an ambitious player point with the risk you run when you return with the darkness advancing.
 
+To summarize it:
+
+**FUN** | **PLAYERS**   
+------------ | ------------- 
+ Solve | Achievers 
+Advance | Ambitious
+Risk/Challenge
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
