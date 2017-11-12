@@ -1,19 +1,27 @@
-**The mechanics of Gex are simple: left-right side displacement, jump, double jump and special power.**
+### Mechanics
+#### Basic
+The mechanics of Gex are simple: left-right side displacement, jump, double jump and special power.
 
-##### Dimensional Change
+#### Dimensional Change
 This ability has a short duration and you have to let Gex rest to be able to use it again.
 The additional power, called Dimensional Change, consists of a momentary dimension change that repels objects with which it can interact within its radius. This ability has a short duration and you have to let Gex rest to be able to use it again.
 
-##### Barrels
-The .. world has a different kind of substances that can hinder your way. 
+****
+
+### Power Ups
+#### Barrels
+The Geomex world has a different kind of substances that can hinder your way. 
 * **Acid**: Watch out! If you touch this substance will lose armor by corrosion.
 * **Oil**: If the darkness is hunting you make sure don't fall into this puddle.
 * **Mechanic Lubricant**: Use this speed boost to keep out the darkness, but do not fall!
 
-##### Portal
+****
+
+### Items
+#### Portal
 In each level, you must collect a piece of the portal that will take you back home. To pick it up you just need to find them and go over.
 
-###### PC CONTROLS
+#### PC Controls
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
 ------------ | ------------- | ------------- | ------------ | -------------
 _A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ | _Spacebar_
@@ -24,6 +32,9 @@ _A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ | _Spacebar_
 ------------ | ------------ | 
 _Enter_ | _Esc_
 _Left mouse_ |
+
+
+#### XBox Controller
 
 ***
 
