@@ -8,10 +8,11 @@
      - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
      - [Fun and Types of Player](https://github.com/bymsa17/EMAX/wiki/Introduction#fun-and-types-of-players)
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
-     - Controls
+     - Mechanics
           - Basic controls
           - Dimensional Change
-          - PC controls
+     - Controls
+          - PC 
           - XBox controller
      - Power Ups
           - 1
