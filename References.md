@@ -3,7 +3,7 @@
 ### **In reference to the idea**:
 The maximum references we have regarding the general concept of history are two:
 * **Club Super3**: TV3 children's series in its version since 2006 where by the invention of the antagonist cartoons had to flee from their world to the human by the disappearance of theirs.
-* **Don’t Starve**: of Klei Entertainment released in 2013. The protagonist is absorbed into a world where he will survive and fight to flee.
+* **Don’t Starve**: From the studio Klei Entertainment released in 2013. The protagonist is absorbed into a world where he will survive and fight to flee.
 
 
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_DontStarve_03.png)
