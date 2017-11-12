@@ -2,37 +2,42 @@
 ### Xabi Llobera
 Concept artist (Main Character)
 
-* **GitHub:** https://github.com/Xabillobera
-* **ArtStation:** https://www.artstation.com/xabillobera
+* [**GitHub**](https://github.com/Xabillobera)
+* [**ArtStation**](https://www.artstation.com/xabillobera)
 ***
 
 ### Marta Segura
 Principal programmer and Concept artist (props)
 
-* **GitHub:** https://github.com/bymsa17
-* **ArtStation:** https://www.artstation.com/bymsa17
+* [**GitHub**](https://github.com/bymsa17)
+* [**ArtStation**](https://www.artstation.com/bymsa17)
 ***
 
 ### Evgeniia Dron
 Concept artist (props)
 
-* **GitHub:** https://github.com/EvgeniiaD
-* **ArtStation:** https://www.artstation.com/evgeniia
+* [**GitHub**](https://github.com/EvgeniiaD)
+* [**ArtStation**](https://www.artstation.com/evgeniia)
 ***
 
 ### Albert C. Boixet
 Concept artist (Scientific) and GDD-Wiki creator
 
-* [**GitHub**] (https://github.com/Fokusini)
-* [**ArtStation**] (https://www.artstation.com/fokus)
-* [**Twitter**] (https://twitter.com/AlbertFokus)
-* [**Instagram**] (https://www.instagram.com/fokusini/)
-* [**Youtube**] (https://www.youtube.com/user/FokusAlbert)
+* [**GitHub**](https://github.com/Fokusini)
+* [**ArtStation**](https://www.artstation.com/fokus)
+* [**Twitter**](https://twitter.com/AlbertFokus)
+* [**Instagram**](https://www.instagram.com/fokusini/)
+* [**Youtube**](https://www.youtube.com/user/FokusAlbert)
 * **Mail**: campillo.boixet.albert@gmail.com
 ***
 
 #### GRATITUDES
-Thanks to ...
+Thanks to:
+    * **Ivan Mesa**: Teacher of Game Design.
+    * **Ramón Santamaría**: Teacher of Programming, Git & Work Methodologies.
+    * **David Moreno**: Teacher of Art.
+    * **Santiago Garau**: Teacher of Interfaces, Design & GDD.
+    * **Sergio Martínez**: Teacher of Unity.
 ***
 
 
