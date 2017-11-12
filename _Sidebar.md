@@ -2,11 +2,11 @@
 
 - [INTRODUCTION](https://github.com/bymsa17/EMAX/wiki/Introduction)
      - [Description](https://github.com/bymsa17/EMAX/wiki/Introduction#description)
-     - General Characteristics
+     - [General Characteristics](https://github.com/bymsa17/EMAX/wiki/Introduction#general-characteristics)
      - [Synopsis](https://github.com/bymsa17/EMAX/wiki/Introduction#synopsis)
      - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Introduction#gameplay)
      - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
-     - Fun and Types of Player
+     - [Fun and Types of Player](https://github.com/bymsa17/EMAX/wiki/Introduction#fun-and-types-of-players)
 - [MECHANICS](https://github.com/bymsa17/EMAX/wiki/Mechanics)
      - Controls
           - Basic controls
