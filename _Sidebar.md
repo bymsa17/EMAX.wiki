@@ -36,8 +36,9 @@
           - 3
      - Camera Sistem
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
-     - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
-     - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
+     - [Characters and his progression](https://github.com/bymsa17/EMAX/wiki/Characters#characters-and-his-progression)
+          - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
+          - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
 - [INTERFACES](https://github.com/bymsa17/EMAX/wiki/Interface)
      - [Main menu]()
      - [Options]()
