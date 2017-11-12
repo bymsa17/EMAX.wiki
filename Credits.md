@@ -33,11 +33,11 @@ Concept artist (Scientific) and GDD-Wiki creator
 
 #### GRATITUDES
 Thanks to:
-    * **Ivan Mesa**: Teacher of Game Design.
-    * **Ramón Santamaría**: Teacher of Programming, Git & Work Methodologies.
-    * **David Moreno**: Teacher of Art.
-    * **Santiago Garau**: Teacher of Interfaces, Design & GDD.
-    * **Sergio Martínez**: Teacher of Unity.
+* **Ivan Mesa**: Teacher of Game Design.
+* **Ramón Santamaría**: Teacher of Programming, Git & Work Methodologies.
+* **David Moreno**: Teacher of Art.
+* **Santiago Garau**: Teacher of Interfaces, Design & GDD.
+* **Sergio Martínez**: Teacher of Unity.
 ***
 
 
