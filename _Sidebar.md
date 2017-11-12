@@ -40,10 +40,10 @@
           - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
           - [Gex](https://github.com/bymsa17/EMAX/wiki/Characters#gex)
 - [INTERFACES](https://github.com/bymsa17/EMAX/wiki/Interface)
-     - [Main menu]()
-     - [Options]()
-     - World
-     - [Gameplay]()
+     - [Main menu] ()
+     - [Options] ()
+     - [World] ()
+     - [Gameplay] ()
 - [DESIGN](https://github.com/bymsa17/EMAX/wiki/Design)
      - Level Design
      - Sound Design
