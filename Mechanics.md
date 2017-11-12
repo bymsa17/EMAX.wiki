@@ -9,17 +9,24 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 ****
 
 ### Power Ups & Decreasers
-#### Barrels
+#### Substances
 The Geomex world has a different kind of substances that can hinder or favor your way. 
 * **Acid**: Watch out! If you touch this substance will lose armor by corrosion.
 * **Oil**: If the darkness is hunting you make sure don't fall into this puddle.
 * **Mechanic Lubricant**: Use this speed boost to keep out the darkness, but do not fall!
+#### Bubbles
+* This bubbling chemical mixture will cause strange mutations in you. we advise you not to touch it... as a precaution.
 
 ****
 
 ### Items
+#### Armor
+The life that you have is presented to you in the form of armor. As you lose life, you lose pieces.
+
 #### Portal
 In each level, you must collect a piece of the portal that will take you back home. To pick it up you just need to find them and go over.
+
+****
 
 #### PC Controls
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
