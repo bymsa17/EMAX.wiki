@@ -8,3 +8,8 @@ Scores vary depending on how you pass the level:
 
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
+
+
+FLOWCHART
+
+(https://github.com/EMAX/WikiRsources/flowcharts.png)
