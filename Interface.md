@@ -7,4 +7,4 @@
 *Flowchart*
 
 
-[Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
+[*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
