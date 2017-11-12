@@ -8,6 +8,23 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 
 ****
 
+#### PC Controls
+**Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
+------------ | ------------- | ------------- | ------------ | -------------
+_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ |  _Left mouse_
+← - → |Alt+← - Alt+→ | ↑ |  ↑↑ | _Spacebar_ 
+
+
+**Select** | **Pause** | 
+------------ | ------------ | 
+_Enter_ | _Esc_
+_Left mouse_ |
+
+
+#### XBox Controller
+
+****
+
 ### Power Ups & Decreasers
 #### Substances
 The Geomex world has a different kind of substances that can hinder or favor your way. 
@@ -35,25 +52,6 @@ Scores vary depending on how you pass the level:
 - **Number of deaths**: For each death, you have a penalty.
 - **Uses of Dimensional Change**: Each level has, by design, a minimum number of uses of the special ability. For each time you use it more, you will subtract points.
 - **Portal piece**: The maximum score is only achieved if you collect the piece from the portal. Portal piece: The maximum score is only achieved if you collect the piece from the portal.
-
-****
-
-#### PC Controls
-**Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
------------- | ------------- | ------------- | ------------ | -------------
-_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ |  _Left mouse_
-← - → |Alt+← - Alt+→ | ↑ |  ↑↑ | _Spacebar_ 
-
-
-**Select** | **Pause** | 
------------- | ------------ | 
-_Enter_ | _Esc_
-_Left mouse_ |
-
-
-#### XBox Controller
-
-***
 
 
 [*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
