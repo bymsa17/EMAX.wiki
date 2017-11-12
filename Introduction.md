@@ -45,4 +45,4 @@ To summarize it:
 Advance | Ambitious
 Risk/Challenge
 
-[*Back to Wiki Home*](https://github.com/bymsa17/EMAX/wiki)
+[*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
