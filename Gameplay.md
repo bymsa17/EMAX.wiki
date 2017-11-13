@@ -7,7 +7,13 @@ En las Operacionales, son las reglas que van a operar durante todo nuestro juego
 
 * Reglas de inicio: En esta describimos como tiene que estar el juego cuando vamos a comenzar, por ejemplo, en el Mario Kart estaríamos en la parrilla de salida, el tiempo estaría en 00", nuestras monedas estarían en 3, el semáforo de salida estaría en rojo... es decir, todos los elementos del juego, como deben estar cuando vamos a iniciarlo.
 
-A la hora de empezar tendremos todas la vida al maximo con las antenas encendidas. En el marcador de recorrido tanto el icono del Gex como el de la oscuridad 
+A la hora de empezar tendremos todas la vida al maximo con las antenas encendidas. 
+En el marcador de recorrido tanto el icono del Gex como el de la oscuridad estaran posicionados en la banda izquierda de la barra.
+El marcador de obtencion de pieza del portal estara ensombrecido.
+El marcador de la habilidad "cambio dimensional" estara vacio.
+El jugador estara posicionado a la izquierda de la pantalla.
+La oscuridad no aparece en pantalla.
+La puntuación está en 70.
 
 * Reglas de progresión: que es lo que deberemos ir haciendo para superar el nivel, por ejemplo, volviendo al caso de Mario Kart, pues deberemos recorrer las vueltas determinadas antes que los demás, obteniendo objetos para tener ventajas sobre el resto de rivales.
 
