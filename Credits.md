@@ -38,6 +38,11 @@ Thanks to:
 * **David Moreno**: Teacher of Art.
 * **Santiago Garau**: Teacher of Interfaces, Design & GDD.
 * **Sergio Martínez**: Teacher of Unity.
+
+
+And to all the CEV for their teaching, companionship and their time.
+
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/logo-TALENTOS-EN-ACCION_CEV_logos-1.png)
 ***
 
 
