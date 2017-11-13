@@ -58,7 +58,7 @@ Scores vary depending on how you pass the level:
 - **Time**: Each level has a minimum design time, every second you do more will be subtracting points.
 - **Number of deaths**: For each death, you have a penalty.
 - **Uses of Dimensional Change**: Each level has, by design, a minimum number of uses of the special ability. For each time you use it more, you will subtract points.
-- **Portal piece**: The maximum score is only achieved if you collect the piece from the portal. Portal piece: The maximum score is only achieved if you collect the piece from the portal.
+- **Portal piece**: The maximum score is only achieved if you collect the piece from the portal.
 
 
 [*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
