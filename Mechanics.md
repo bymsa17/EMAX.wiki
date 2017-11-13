@@ -9,19 +9,24 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 ****
 ### Controls
 #### PC Controls
-**Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** 
------------- | ------------- | ------------- | ------------ | -------------
-_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ |  _Left mouse_
-← - → |Alt+← - Alt+→ | ↑ |  ↑↑ | _Spacebar_ 
+**Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** | **Select** | **Pause** | 
+------------ | ------------- | ------------- | ------------ | ------------- | ------------ | ------------ |
+_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ |  _Left mouse_ | _Enter_ | _Esc_
+← - → |Alt+← - Alt+→ | ↑ |  ↑↑ | _Spacebar_  | _Left mouse_ |
 
 
-**Select** | **Pause** | 
------------- | ------------ | 
-_Enter_ | _Esc_
-_Left mouse_ |
+
+ 
+
+
 
 
 #### XBox Controller
+Here is an explanation of how to use the controls in the xbox control.
+
+To run you have to hold down the trigger while using the displacement buttons. To do the double jump you must press twice the jump button.
+
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/XBOX.png)
 
 ****
 
