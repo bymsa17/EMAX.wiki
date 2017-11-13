@@ -32,18 +32,17 @@ En el gameplay:
 En las pantallas de menús:
 - En la pantalla principal suena una música de tensión.
 - Durante todos los menús se escucha la misma música ambiental, al pasar el ratón por encima de los botones de opciones se escucha un sonido de selección.
+- En la pantalla de pausa no se escucha nada de música.
+- En la pantalla de rewards hay sonido al contar la puntuación y cuando se muestra la pieza del portal obtenida.
 
 En el gameplay:
 - Cuando la oscuridad se acerca al player o cuando éste se encuentra en momentos de microflow (resolución de puzzles) suena una música más tensa.
+- Al finalizar el gameplay aparece la pantalla del diario donde hay sonido de escritura mientras se cuenta la historia, sonido de pasar pagina al finalizar la explicación y música tranquila.
 
 En el player:
 - Cuando el player pierde vida y las luces de sus antenas se apagan, se escucha un ruido de luz fundiéndose para indicar que se pierde energía.
 
 
-
-
-
-(- misma musica en menus, sonido al cambiar de pantalla, pausa en silencio, pantalla rewards sonido puntuacion y pieza, en pantalla diario sonido de escritura, pasar pagina, musica dulce...)
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
 
