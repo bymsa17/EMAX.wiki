@@ -1,7 +1,5 @@
 Flow & Microflow
-Fundational Laws
-Flow of the game
-Metric
+Foundational Laws
 Feedback
 Levels
 Camera Sistem
