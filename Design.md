@@ -12,11 +12,11 @@ Flowchart
 
 ## Fx Design
 
-Vida del player: iluminacion en las antenas
-Carga de habilidad: destello al cargarse
-Pieza portal:  destello al obtenerla
-Player recibe daño: parpadea/animacion hit
-Pasar por el checkpoint
+- Vida del player: iluminacion en las antenas
+- Carga de habilidad: destello al cargarse
+- Pieza portal:  destello al obtenerla
+- Player recibe daño: parpadea/animacion hit
+- Pasar por el checkpoint
 
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
