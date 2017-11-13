@@ -37,8 +37,8 @@ From the beginning we decided to create it with a contemporary art known as poly
 
 * **Alto’s**: From the Snowman studio and created with Unity, the same engine used in Geomex. In this case, there are curves, but they are very scarce, and their minimalism of shapes and colors creates an atmosphere very pleasing to the vision.
 
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_alto's.png)
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_steam_world_dig.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/referencias_alto's.png)
 
 ***
 
