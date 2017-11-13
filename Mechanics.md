@@ -48,6 +48,8 @@ The life that you have is presented to you in the form of armor. As you lose lif
 #### Portal
 In each level, you must collect a piece of the portal that will take you back home. To pick it up you just need to find them and go over.
 
+![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/portal.png)
+
 ****
 ### Score
 In each level, you can get different achievements like time record, the piece of the portal, numbers of deaths and points.
