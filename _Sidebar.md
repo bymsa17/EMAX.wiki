@@ -41,8 +41,10 @@
      - Flowchart
 - [FAQ's](https://github.com/bymsa17/EMAX/wiki/FAQ's)
 - [REFERENCES](https://github.com/bymsa17/EMAX/wiki/References)
-     - Mechanics
-     - Graphics
+     - [Idea](https://github.com/bymsa17/EMAX/wiki/References#in-reference-to-the-idea)
+     - [Technical](https://github.com/bymsa17/EMAX/wiki/References#with-reference-to-the-technical-sections)
+     - [Mechanics](https://github.com/bymsa17/EMAX/wiki/References#in-reference-to-the-sections-of-the-mechanics)
+     - [Graphics](https://github.com/bymsa17/EMAX/wiki/References#with-reference-to-the-graphics)
 - [CREDITS](https://github.com/bymsa17/EMAX/wiki/Credits)
      - [Development Team](https://github.com/bymsa17/EMAX/wiki/Credits#development-team)
      - [Gratitudes](https://github.com/bymsa17/EMAX/wiki/Credits#gratitudes)
