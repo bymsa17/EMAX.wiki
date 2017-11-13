@@ -4,6 +4,7 @@ Concept artist (Main Character)
 
 * [**GitHub**](https://github.com/Xabillobera)
 * [**ArtStation**](https://www.artstation.com/xabillobera)
+* **Mail**: xabi.bmx@gmail.com
 ***
 
 ### Marta Segura
@@ -11,6 +12,7 @@ Principal programmer and Concept artist (props)
 
 * [**GitHub**](https://github.com/bymsa17)
 * [**ArtStation**](https://www.artstation.com/bymsa17)
+* **Mail**: martaseguraaymerich@gmail.com
 ***
 
 ### Evgeniia Dron
@@ -18,6 +20,7 @@ Concept artist (props)
 
 * [**GitHub**](https://github.com/EvgeniiaD)
 * [**ArtStation**](https://www.artstation.com/evgeniia)
+* **Mail**: 
 ***
 
 ### Albert C. Boixet
