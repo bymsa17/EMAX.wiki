@@ -4,7 +4,7 @@ The sociopath, the asocial, the marginalized... everything we know about our Doc
 His greatest achievement has resulted in a portal to the laboratory he so desires but will send one of his minions to gather information and ensure the viability of the matter.
 
 
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/Wiki_Scient_Concept.jpg)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/scientist_concept.png)
 
 ***
 
