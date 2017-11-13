@@ -41,9 +41,9 @@ En el player:
 
 
 
-- Sonido electrico al perder vida
-- musica tension en la intro y cerca de la niebla, momentos de micorflow(resolucion de puzzle)
-- misma musica en menus, sonido al cambiar de pantalla, pausa en silencio, pantalla rewards sonido puntuacion y pieza, en pantalla diario sonido de escritura, pasar pagina, musica dulce...
+
+
+(- misma musica en menus, sonido al cambiar de pantalla, pausa en silencio, pantalla rewards sonido puntuacion y pieza, en pantalla diario sonido de escritura, pasar pagina, musica dulce...)
 
 [Back to **Index**](https://github.com/bymsa17/EMAX/wiki/Index)
 
