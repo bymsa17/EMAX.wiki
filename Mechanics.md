@@ -26,7 +26,7 @@ Here is an explanation of how to use the controls in the xbox control.
 
 To run you have to hold down the trigger while using the displacement buttons. To do the double jump you must press twice the jump button.
 
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/EjemploBarriles.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/XBOX.png)
 
 ****
 
