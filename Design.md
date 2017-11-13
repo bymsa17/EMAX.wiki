@@ -12,10 +12,18 @@ Flowchart
 
 ## Fx Design
 
-- Vida del player: iluminacion en las antenas
+En el player:
+- Durante el gameplay la vida del player se muetra con iluminación en sus dos antenas, a medida que el player recibe daño estas luces parpadean hasta apagarse para indicar que se ha perdido esa vida. De esta forma, el player tiene tres vidas antes de morir definitivamente y tener que reiniciar la partida.
+- Además, el player reacliza una animación y se tiñe de rojo con un alpha para indicar este daño.
+- Cuando el player activa la habilidad de cambio dimensional 
+
+En la interface:
+- Cuando la habilidad 
+
+En el gamplay: 
+
 - Carga de habilidad: destello al cargarse
 - Pieza portal:  destello al obtenerla
-- Player recibe daño: parpadea/animacion hit
 - Pasar por el checkpoint
 
 ## Sound Design
