@@ -1,23 +1,29 @@
-Flow & Microflow
+### Flow & Microflow
 
 
-Reglas Fundacionales:
+### Reglas Fundacionales:
 
-En las Operacionales, son las reglas que van a operar durante todo nuestro juego, desde el inicio, pasando por la progresión y hasta finalizarlo, hay otros 3 subapartados.
+#### Reglas de inicio: 
+* A la hora de empezar tendremos todas la vida al maximo con las antenas encendidas. 
+* En el marcador de recorrido tanto el icono del Gex como el de la oscuridad estaran posicionados en la banda izquierda de la barra.
+* El marcador de obtencion de pieza del portal estara ensombrecido.
+* El marcador de la habilidad "cambio dimensional" estara vacio.
+* El jugador estara posicionado a la izquierda de la pantalla.
+* La oscuridad no aparece en pantalla.
+* La puntuación está en 70.
 
-* Reglas de inicio: En esta describimos como tiene que estar el juego cuando vamos a comenzar, por ejemplo, en el Mario Kart estaríamos en la parrilla de salida, el tiempo estaría en 00", nuestras monedas estarían en 3, el semáforo de salida estaría en rojo... es decir, todos los elementos del juego, como deben estar cuando vamos a iniciarlo.
+#### Reglas de progresión: 
+que es lo que deberemos ir haciendo para superar el nivel, por ejemplo, volviendo al caso de Mario Kart, pues deberemos recorrer las vueltas determinadas antes que los demás, obteniendo objetos para tener ventajas sobre el resto de rivales.
 
-A la hora de empezar tendremos todas la vida al maximo con las antenas encendidas. 
-En el marcador de recorrido tanto el icono del Gex como el de la oscuridad estaran posicionados en la banda izquierda de la barra.
-El marcador de obtencion de pieza del portal estara ensombrecido.
-El marcador de la habilidad "cambio dimensional" estara vacio.
-El jugador estara posicionado a la izquierda de la pantalla.
-La oscuridad no aparece en pantalla.
-La puntuación está en 70.
+* Deberas llegar al final del nivel antes de que la oscuridad te absorba.
+* A menor numero de vidas que pierdas mayor sera la puntuación.
+* Completar puzzles para seguir el camino.
+* Evitar el contacto con los decreasers.
+* Usar el minimo de veces la habilidad especial "Cambio dimensional".
+* Conseguir la pieza del portal.
 
-* Reglas de progresión: que es lo que deberemos ir haciendo para superar el nivel, por ejemplo, volviendo al caso de Mario Kart, pues deberemos recorrer las vueltas determinadas antes que los demás, obteniendo objetos para tener ventajas sobre el resto de rivales.
-
-* Reglas de finalización: Pues como su nombre indica, como deberá estar todo para superar o no el nivel, en Mario Kart sería llegar a la meta entre los 5 primeros para puntuar (para acabarla con éxito), o del sexto en adelante para no puntuar.
+#### Reglas de finalización: 
+Pues como su nombre indica, como deberá estar todo para superar o no el nivel, en Mario Kart sería llegar a la meta entre los 5 primeros para puntuar (para acabarla con éxito), o del sexto en adelante para no puntuar.
 En un juego de plataformas tipo Super Mario sería llegar a la meta sin haber perdido nuestras vidas y antes de que acabara el tiempo límite.
 
 
