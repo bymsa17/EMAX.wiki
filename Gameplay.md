@@ -13,8 +13,6 @@
 * La puntuación está en 70.
 
 #### Reglas de progresión: 
-que es lo que deberemos ir haciendo para superar el nivel, por ejemplo, volviendo al caso de Mario Kart, pues deberemos recorrer las vueltas determinadas antes que los demás, obteniendo objetos para tener ventajas sobre el resto de rivales.
-
 * Deberas llegar al final del nivel antes de que la oscuridad te absorba.
 * A menor numero de vidas que pierdas mayor sera la puntuación.
 * Completar puzzles para seguir el camino.
