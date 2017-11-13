@@ -17,7 +17,7 @@
      - [Scores](https://github.com/bymsa17/EMAX/wiki/Mechanics#score)
 - [GAMEPLAY](https://github.com/bymsa17/EMAX/wiki/Gameplay)
      - Flow & Microflow
-     - Fundational Laws
+     - Foundational Laws
      - Feedback
      - Levels
      - Camera Sistem
