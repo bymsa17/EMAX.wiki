@@ -54,4 +54,7 @@ Camera Sistem
 
 
 ## LEVELS
-- puntos de guardado (ckeckpoints), final gameplay guardado automatico
+Durante los niveles hay un ckeckpoint que sirve como punto de guardado a mitad del nivel y permite reiniciar la partida desde ese punto en caso de muerte.
+Al finalizar el nivel y pasar a la pantalla de rewards hay un guardado automatico del nivel que registra la puntuación obtenida del jugador.
+
+## Camera Sistem
