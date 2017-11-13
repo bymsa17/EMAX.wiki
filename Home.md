@@ -1,4 +1,4 @@
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/PortadaWiki.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/portada_wiki.png)
 
 Welcome to the Geomex wiki, here you will find the game design document and all the information about it.
 
