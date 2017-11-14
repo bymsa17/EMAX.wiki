@@ -9,7 +9,7 @@
 *In the course marker, both the Gex icon and the darkness icon will be positioned on the left side of the bar.
 * The portal's piece obtaining marker will be overshadowed.
 * The "dimensional change" skill marker will be empty.
-* E* The player will be positioned to the left of the screen.
+* The player will be positioned to the left of the screen.
 * The darkness does not appear on the screen.
 * The score is at 70.
 
