@@ -6,7 +6,7 @@
 
 #### Start rules: 
 * At the time of beginning we will have all the life to the maximum with the antennas on.
-*In the course marker, both the Gex icon and the darkness icon will be positioned on the left side of the bar.
+* In the course marker, both the Gex icon and the darkness icon will be positioned on the left side of the bar.
 * The portal's piece obtaining marker will be overshadowed.
 * The "dimensional change" skill marker will be empty.
 * The player will be positioned to the left of the screen.
