@@ -1,4 +1,5 @@
 *Main menu*
+![](https://github.com/bymsa17/EMAX/blob/master/Mockups/mockup_title_screen_01.png)
 
 *Options*
 
