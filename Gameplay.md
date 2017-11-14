@@ -81,6 +81,7 @@ Al finalizar el nivel y pasar a la pantalla de rewards hay un guardado automatic
 
 ****
 
+
 ### CAMERA SISTEM
 Being a side scrolling game in 2D, the camera is also lateral and follows the movement of the player, both in the lateral advance and in the jumps, leaving more space towards the side in which it is oriented.
 At times when the player experiences a rise or fall in the level, the camera moves back to provide more vision of the space to the player.
