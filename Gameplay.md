@@ -72,8 +72,8 @@ Son aquellas que derivan de todas las condiciones anteriores y de todas las mec√
 #### Metric
 - It consists of three levels
      - each level will have a duration of 3 to 5 minutes approx.
-- the complete game (between gameplay, animatics and history) will have a duration of 25 minutes approx.
-- the game will be measured by metric units of meter that we will call **unit**.
+- The complete game (between gameplay, animatics and history) will have a duration of 25 minutes approx.
+- The game will be measured by metric units of meter that we will call **unit**.
 
 #### Checkpoints
 During the levels there is a checkpoint that serves as a save point in the middle of the level and allows you to restart the game from that point in case of death.
