@@ -51,7 +51,7 @@ Son aquellas que derivan de todas las condiciones anteriores y de todas las mec√
 
 ****
 
-### Rewards
+### REWARDS
 
 **SMALL** | **MEDIUM** |  **LARGE**  
 ------------ | ------------- | ------------- 
