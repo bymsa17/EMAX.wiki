@@ -7,7 +7,7 @@
 ## Gameplay HUD
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/distribucion_HUD.png)
 
-*Flowchart*
+## Flowchart
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/flowcharts.png)
 
 
