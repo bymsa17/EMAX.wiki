@@ -1,14 +1,14 @@
-*Main menu*
+## Title screen
 ![](https://github.com/bymsa17/EMAX/blob/master/Mockups/mockup_title_screen_01.png)
 
-*Options*
+## Options screen
+![](https://github.com/bymsa17/EMAX/blob/master/Mockups/mockup_options_screen_01.png)
 
-*Gameplay*
+## Gameplay HUD
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/distribucion_HUD.png)
 
 *Flowchart*
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/flowcharts.png)
 
-*HUD*
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/distribucion_HUD.png)
 
 [*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
