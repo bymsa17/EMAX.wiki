@@ -2,31 +2,31 @@
 
 ****
 
-### Reglas Fundacionales:
+### FOUNDATINONAL RULES:
 
-#### Reglas de inicio: 
-* A la hora de empezar tendremos todas la vida al maximo con las antenas encendidas. 
-* En el marcador de recorrido tanto el icono del Gex como el de la oscuridad estaran posicionados en la banda izquierda de la barra.
-* El marcador de obtencion de pieza del portal estara ensombrecido.
-* El marcador de la habilidad "cambio dimensional" estara vacio.
-* El jugador estara posicionado a la izquierda de la pantalla.
-* La oscuridad no aparece en pantalla.
-* La puntuación está en 70.
+#### Start rules: 
+* At the time of beginning we will have all the life to the maximum with the antennas on.
+*In the course marker, both the Gex icon and the darkness icon will be positioned on the left side of the bar.
+* The portal's piece obtaining marker will be overshadowed.
+* The "dimensional change" skill marker will be empty.
+* E* The player will be positioned to the left of the screen.
+* The darkness does not appear on the screen.
+* The score is at 70.
 
-#### Reglas de progresión: 
-* Deberas llegar al final del nivel antes de que la oscuridad te absorba.
-* A menor numero de vidas que pierdas mayor sera la puntuación.
-* Completar puzzles para seguir el camino.
-* Evitar el contacto con los decreasers.
-* Usar el minimo de veces la habilidad especial "Cambio dimensional".
-* Conseguir la pieza del portal.
+#### Progress rules: 
+* You must reach the end of the level before the darkness absorbs you.
+* The fewer lives you lose, the higher the score.
+* Complete puzzles to follow the path.
+* Avoid contact with decreasers.
+* Use the minimum times the special ability "dimensional change".
+* Get the piece of the portal.
 
 #### Reglas de finalización: 
 Pues como su nombre indica, como deberá estar todo para superar o no el nivel, en Mario Kart sería llegar a la meta entre los 5 primeros para puntuar (para acabarla con éxito), o del sexto en adelante para no puntuar.
 En un juego de plataformas tipo Super Mario sería llegar a la meta sin haber perdido nuestras vidas y antes de que acabara el tiempo límite.
 
 
-Reglas Constitutivas:
+#### Reglas Constitutivas:
 
 Son aquellas normas que nos permitirán avanzar y acabar el juego con éxito pero también las que nos llevarán al fracaso, es decir, las normas que constituyen el juego, por ejemplo, en Super Mario serían algo así:
 
@@ -38,7 +38,7 @@ Son aquellas normas que nos permitirán avanzar y acabar el juego con éxito per
 -.... (hay más)
 
 
-Reglas implícitas: 
+#### Reglas implícitas: 
 
 Son aquellas que derivan de todas las condiciones anteriores y de todas las mecánicas que hayamos instaurado en el juego, por ejemplo, una vez mas en Super Mario serían:
 
