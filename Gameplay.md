@@ -62,7 +62,7 @@ Son aquellas que derivan de todas las condiciones anteriores y de todas las mec√
 
 ****
 
-### Levels
+### LEVELS
 
 #### Definition
 ##### Level 1
@@ -70,14 +70,14 @@ Son aquellas que derivan de todas las condiciones anteriores y de todas las mec√
 ##### Level 3
 
 #### Metric
-- consta de tres niveles
-     - cada nivel tendra una durada de 3 a 5 minutos aprox.
-- el jego completo(entre gameplay, animaticas e historia) tendra una durada de 25 minutos aprox.
-- el juego estara medido por unidades metricas de metro.
+- It consists of three levels
+     - each level will have a duration of 3 to 5 minutes approx.
+- the complete game (between gameplay, animatics and history) will have a duration of 25 minutes approx.
+- the game will be measured by metric units of meter that we will call **unit**.
 
-#### Checpoints
-Durante los niveles hay un ckeckpoint que sirve como punto de guardado a mitad del nivel y permite reiniciar la partida desde ese punto en caso de muerte.
-Al finalizar el nivel y pasar a la pantalla de rewards hay un guardado automatico del nivel que registra la puntuaci√≥n obtenida del jugador.
+#### Checkpoints
+During the levels there is a checkpoint that serves as a save point in the middle of the level and allows you to restart the game from that point in case of death.
+At the end of the level and move to the rewards screen there is an automatic level saved that records the score obtained from the player.
 
 ****
 
