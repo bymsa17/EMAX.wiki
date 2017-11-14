@@ -56,7 +56,7 @@ Feedback
 Levels
 Camera Sistem
 
-## Rewards
+### Rewards
 
 **SMALL** | **MEDIUM** |  **LARGE**  
 ------------ | ------------- | ------------- 
@@ -65,11 +65,19 @@ Camera Sistem
 -deaths | more enemies
 -uses of DC
 
-## LEVELS
+### Levels
+
+#### Metric
+- consta de tres niveles
+     - cada nivel tendra una durada de 3 a 5 minutos aprox.
+- el jego completo(entre gameplay, animaticas e historia) tendra una durada de 25 minutos aprox.
+- el juego estara medido por unidades metricas de metro.
+
+#### Checpoints
 Durante los niveles hay un ckeckpoint que sirve como punto de guardado a mitad del nivel y permite reiniciar la partida desde ese punto en caso de muerte.
 Al finalizar el nivel y pasar a la pantalla de rewards hay un guardado automatico del nivel que registra la puntuación obtenida del jugador.
 
-## Camera Sistem
+### Camera Sistem
 Al ser un juego de scroll lateral en 2D la cámara también es lateral y sigue el movimiento del player, tanto en el avance lateral como en los saltos, dejando más espacio hacia el lado en el que este orientado éste.
 En los momentos en que el jugador experimenta una subida o bajada en el nivel, la cámara retrocede para proporcionar más visión del espacio al jugador.
 Todo el movimiento de la cámara está suavizado para no tener movimientos bruscos y que sea más cómodo para el jugador.
