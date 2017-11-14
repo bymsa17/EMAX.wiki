@@ -1,5 +1,6 @@
 ### Flow & Microflow
 
+****
 
 ### Reglas Fundacionales:
 
@@ -48,13 +49,7 @@ Son aquellas que derivan de todas las condiciones anteriores y de todas las mec�
 - Cuantos más enemigos derrotemos mejor será nuestra puntuación.
 - Al saltar a la bandera de final de fase, cuanto más alto saltemos mejor puntuación conseguiremos...
 
-
-
-
-Foundational Laws
-Feedback
-Levels
-Camera Sistem
+****
 
 ### Rewards
 
@@ -64,6 +59,8 @@ Camera Sistem
 -time | more history
 -deaths | more enemies
 -uses of DC
+
+****
 
 ### Levels
 
@@ -82,7 +79,12 @@ Camera Sistem
 Durante los niveles hay un ckeckpoint que sirve como punto de guardado a mitad del nivel y permite reiniciar la partida desde ese punto en caso de muerte.
 Al finalizar el nivel y pasar a la pantalla de rewards hay un guardado automatico del nivel que registra la puntuación obtenida del jugador.
 
-### Camera Sistem
-Al ser un juego de scroll lateral en 2D la cámara también es lateral y sigue el movimiento del player, tanto en el avance lateral como en los saltos, dejando más espacio hacia el lado en el que este orientado éste.
-En los momentos en que el jugador experimenta una subida o bajada en el nivel, la cámara retrocede para proporcionar más visión del espacio al jugador.
-Todo el movimiento de la cámara está suavizado para no tener movimientos bruscos y que sea más cómodo para el jugador.
+****
+
+### CAMERA SISTEM
+Being a side scrolling game in 2D, the camera is also lateral and follows the movement of the player, both in the lateral advance and in the jumps, leaving more space towards the side in which it is oriented.
+At times when the player experiences a rise or fall in the level, the camera moves back to provide more vision of the space to the player.
+All the movement of the camera is softened so as not to have sudden movements and that is more comfortable for the player.
+
+
+[*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
