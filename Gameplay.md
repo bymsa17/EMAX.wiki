@@ -56,6 +56,14 @@ Feedback
 Levels
 Camera Sistem
 
+## Rewards
+
+**SMALL** | **MEDIUM** |  **LARGE**  
+------------ | ------------- | ------------- 
+ +1 piece of portal | +1 new level  | back to yours world
+-time | more history
+-deaths | more enemies
+-uses of DC
 
 ## LEVELS
 Durante los niveles hay un ckeckpoint que sirve como punto de guardado a mitad del nivel y permite reiniciar la partida desde ese punto en caso de muerte.
