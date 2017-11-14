@@ -67,6 +67,11 @@ Camera Sistem
 
 ### Levels
 
+#### Definition
+##### Level 1
+##### Level 2
+##### Level 3
+
 #### Metric
 - consta de tres niveles
      - cada nivel tendra una durada de 3 a 5 minutos aprox.
