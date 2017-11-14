@@ -5,7 +5,7 @@
 ![](https://github.com/bymsa17/EMAX/blob/master/Mockups/mockup_options_screen_01.png)
 
 ## Gameplay HUD
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/distribucion_HUD.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/distribucionHUD.png)
 
 ## Flowchart
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/flowcharts.png)
