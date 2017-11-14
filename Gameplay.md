@@ -1,4 +1,4 @@
-### Flow & Microflow
+### FLOW & MICROFLOW
 
 ****
 
@@ -48,6 +48,9 @@ Son aquellas que derivan de todas las condiciones anteriores y de todas las mec�
 - La acumulación de monedas nos permitirá aumentar nuestra puntuación y llegar a 100 nos dará una vida adicional.
 - Cuantos más enemigos derrotemos mejor será nuestra puntuación.
 - Al saltar a la bandera de final de fase, cuanto más alto saltemos mejor puntuación conseguiremos...
+
+****
+### FEEDBACK
 
 ****
 
