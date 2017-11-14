@@ -2,9 +2,9 @@
 
 ****
 
-### FOUNDATINONAL RULES:
+### FOUNDATINONAL RULES
 
-#### Start rules: 
+#### Start rules
 * At the time of beginning we will have all the life to the maximum with the antennas on.
 * In the course marker, both the Gex icon and the darkness icon will be positioned on the left side of the bar.
 * The portal's piece obtaining marker will be overshadowed.
@@ -13,7 +13,7 @@
 * The darkness does not appear on the screen.
 * The score is at 70.
 
-#### Progress rules: 
+#### Progress rules
 * You must reach the end of the level before the darkness absorbs you.
 * The fewer lives you lose, the higher the score.
 * Complete puzzles to follow the path.
@@ -21,12 +21,12 @@
 * Use the minimum times the special ability "dimensional change".
 * Get the piece of the portal.
 
-#### Reglas de finalización: 
+#### Reglas de finalización
 Pues como su nombre indica, como deberá estar todo para superar o no el nivel, en Mario Kart sería llegar a la meta entre los 5 primeros para puntuar (para acabarla con éxito), o del sexto en adelante para no puntuar.
 En un juego de plataformas tipo Super Mario sería llegar a la meta sin haber perdido nuestras vidas y antes de que acabara el tiempo límite.
 
 
-#### Reglas Constitutivas:
+#### Reglas Constitutivas
 
 Son aquellas normas que nos permitirán avanzar y acabar el juego con éxito pero también las que nos llevarán al fracaso, es decir, las normas que constituyen el juego, por ejemplo, en Super Mario serían algo así:
 
@@ -38,7 +38,7 @@ Son aquellas normas que nos permitirán avanzar y acabar el juego con éxito per
 -.... (hay más)
 
 
-#### Reglas implícitas: 
+#### Reglas implícitas
 
 Son aquellas que derivan de todas las condiciones anteriores y de todas las mecánicas que hayamos instaurado en el juego, por ejemplo, una vez mas en Super Mario serían:
 
@@ -85,7 +85,7 @@ At the end of the level and move to the rewards screen there is an automatic lev
 ****
 
 
-### CAMERA SISTEM
+### CAMERA SYSTEM
 Being a side scrolling game in 2D, the camera is also lateral and follows the movement of the player, both in the lateral advance and in the jumps, leaving more space towards the side in which it is oriented.
 At times when the player experiences a rise or fall in the level, the camera moves back to provide more vision of the space to the player.
 All the movement of the camera is softened so as not to have sudden movements and that is more comfortable for the player.
