@@ -1,4 +1,4 @@
-### Mechanics
+### MECHANICS
 #### Basic
 The mechanics of Geomex are simple. It has movement through the menus with the keyboard and mouse and, of course, the basic movement of the mine character with left-right side displacement -walking and running-, jump and double jump.
 
@@ -7,7 +7,7 @@ This ability has a short duration and you have to let Gex rest to be able to use
 The additional power, called Dimensional Change, consists of a momentary dimension change that repels objects with which it can interact within its radius. This ability has a short duration and you have to let Gex rest to be able to use it again.
 
 ****
-### Controls
+### CONTROLS
 #### PC Controls
 **Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** | **Select** | **Pause** | 
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------ | ------------ |
@@ -30,7 +30,7 @@ To run you have to hold down the trigger while using the displacement buttons. T
 
 ****
 
-### Power Ups & Decreasers
+### POWER UPS & DECREASERS
 #### Substances
 The Geomex world has a different kind of substances that can hinder or favor your way. 
 * **Acid**: Watch out! If you touch this substance will lose armor by corrosion.
@@ -41,7 +41,7 @@ The Geomex world has a different kind of substances that can hinder or favor you
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/EjemploBarriles.png)
 ****
 
-### Items
+### ITEMS
 #### Armor
 The life that you have is presented to you in the form of armor. As you lose life, you lose pieces.
 
@@ -51,7 +51,7 @@ In each level, you must collect a piece of the portal that will take you back ho
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/portal.png)
 
 ****
-### Score
+### SCORE
 In each level, you can get different achievements like time record, the piece of the portal, numbers of deaths and points.
 
 Scores vary depending on how you pass the level:
