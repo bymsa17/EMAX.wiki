@@ -16,11 +16,12 @@
      - [Items](https://github.com/bymsa17/EMAX/wiki/Mechanics#items)
      - [Scores](https://github.com/bymsa17/EMAX/wiki/Mechanics#score)
 - [GAMEPLAY](https://github.com/bymsa17/EMAX/wiki/Gameplay)
-     - Flow & Microflow
-     - Foundational Laws
-     - Feedback
-     - Levels
-     - Camera Sistem
+     - [Flow & Microflow](https://github.com/bymsa17/EMAX/wiki/Gameplay#flow--microflow)
+     - [Foundational Laws](https://github.com/bymsa17/EMAX/wiki/Gameplay#foundatinonal-rules)
+     - [Feedback](https://github.com/bymsa17/EMAX/wiki/Gameplay#feedback)
+     - [Rewards](https://github.com/bymsa17/EMAX/wiki/Gameplay#rewards)
+     - [Levels](https://github.com/bymsa17/EMAX/wiki/Gameplay#levels)
+     - [Camera Sistem](https://github.com/bymsa17/EMAX/wiki/Gameplay#camera-sistem)
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
      - [Characters and his progression](https://github.com/bymsa17/EMAX/wiki/Characters#characters-and-his-progression)
           - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
