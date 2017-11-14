@@ -42,7 +42,11 @@ To summarize it:
 **FUN** | **PLAYERS**   
 ------------ | ------------- 
  Solve | Achievers 
-Advance | Ambitious
+Progress | Explorers
 Risk/Challenge
+Narrative
+Fantastic
+Collection
+Shortcut
 
 [*Back to **Wiki's Home***](https://github.com/bymsa17/EMAX/wiki)
