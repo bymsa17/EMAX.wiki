@@ -30,7 +30,7 @@
      - [Main menu](https://github.com/bymsa17/EMAX/wiki/Interface#title-screen)
      - [Options](https://github.com/bymsa17/EMAX/wiki/Interface#options-screen)
      - [World](https://github.com/bymsa17/EMAX/wiki/Interfac)
-     - [Gameplay] (https://github.com/bymsa17/EMAX/wiki/Interface#gameplay-hud)
+     - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Interface#gameplay-hud)
      - [Flowchart](https://github.com/bymsa17/EMAX/wiki/Interface#flowchart)
 - [DESIGN](https://github.com/bymsa17/EMAX/wiki/Design)
      - Level Design
