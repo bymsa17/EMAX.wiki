@@ -2,7 +2,6 @@
 
 - [INTRODUCTION](https://github.com/bymsa17/EMAX/wiki/Introduction)
      - [Description](https://github.com/bymsa17/EMAX/wiki/Introduction#description)
-     - [General Characteristics](https://github.com/bymsa17/EMAX/wiki/Introduction#general-characteristics)
      - [Synopsis](https://github.com/bymsa17/EMAX/wiki/Introduction#synopsis)
      - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Introduction#gameplay)
      - [Goal](https://github.com/bymsa17/EMAX/wiki/Introduction#goal)
