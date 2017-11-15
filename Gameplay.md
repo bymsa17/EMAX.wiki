@@ -21,33 +21,23 @@
 * Use the minimum times the special ability "dimensional change".
 * Get the piece of the portal.
 
-#### Reglas de finalización
-Pues como su nombre indica, como deberá estar todo para superar o no el nivel, en Mario Kart sería llegar a la meta entre los 5 primeros para puntuar (para acabarla con éxito), o del sexto en adelante para no puntuar.
-En un juego de plataformas tipo Super Mario sería llegar a la meta sin haber perdido nuestras vidas y antes de que acabara el tiempo límite.
+#### Completion rules
+To overcome the level you will have:
+- Get the portal piece.
+- Arrive alive without the shadow reaching the end of the level before you.
+
+#### Constitutive Rules
+- Go overcoming the levels of the game, avoiding the decreasers and overcoming their obstacles and platforms.
+- Finish the phase without the shadow having absorbed the entire level.
+- The absorption of darkness will make us die or lose part of life.
+- The loss of all lives will mean our death and we will have to restart the game.
 
 
-#### Reglas Constitutivas
-
-Son aquellas normas que nos permitirán avanzar y acabar el juego con éxito pero también las que nos llevarán al fracaso, es decir, las normas que constituyen el juego, por ejemplo, en Super Mario serían algo así:
-
-- Ir superando los niveles del juego, derrotando a los enemigos y superando sus obstáculos y plataformas.
-- Terminar la fase sin que se acabe el tiempo.
-- Un impacto del enemigo nos hará morir o perder nuestro estado de Mario grande.
-- La pérdida de todas las vidas significará nuestra muerte y deberemos recomenzar la partida.
-- Consiguiendo 100 monedas nos darán una vida adicional...
--.... (hay más)
-
-
-#### Reglas implícitas
-
-Son aquellas que derivan de todas las condiciones anteriores y de todas las mecánicas que hayamos instaurado en el juego, por ejemplo, una vez mas en Super Mario serían:
-
-- Desconocemos el número de enemigos que hay en el nivel, pero debemos esquivarlos o derrotarlos al menos con una vida para poder superar el nivel.
-- No conocemos el número de obstáculos o plataformas que nos encontraremos pero deberemos superarlos para alcanzar la meta.
-- La acumulación de power ups, nos darán ventaja sobre los enemigos, pudiendo llegar a tener el Power Up de la flor que nos permitirá derrotar enemigos disparando.
-- La acumulación de monedas nos permitirá aumentar nuestra puntuación y llegar a 100 nos dará una vida adicional.
-- Cuantos más enemigos derrotemos mejor será nuestra puntuación.
-- Al saltar a la bandera de final de fase, cuanto más alto saltemos mejor puntuación conseguiremos...
+#### Implicit rules
+- We do not know the number of decreasers in the level, but we must avoid them in order to overcome the level.
+- We do not know the number of obstacles, platforms or puzzles that we will find but we will have to overcome them to reach the goal.
+- The contact with power ups, will give us an advantage over the darkness.
+- The less time, the less use of special ability and the less number of lives lost, the better our score will be.
 
 ****
 ### FEEDBACK
