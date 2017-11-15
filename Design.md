@@ -1,14 +1,4 @@
 ### Level Design
-### Character Design
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/scientist_concept.png)
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/cientifico.png)
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
-
-### Props Design
-![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_01.png)
-![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_02.png)
-![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_03.png)
-![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_04.png)
 
 ### Fx Design
 
@@ -41,6 +31,18 @@
 
 #### On the player:
 - When the player loses life and the lights of their antennas go out, an electrical noise is heard to indicate that energy is lost.
+### Character Design
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/scientist_concept.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/cientifico.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
+
+### Props Design
+![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_01.png)
+![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_02.png)
+![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_03.png)
+![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_04.png)
+
+
 
 
 
