@@ -1,5 +1,5 @@
 ### Level Design
-
+****
 ### Fx Design
 
 #### In the player:
@@ -16,6 +16,7 @@
 - The portal piece gives off an aura of light until it is picked up by the player.
 - When the player crosses the checkpoint, the light of this one lights up to indicate that it has been activated.
 
+****
 
 ### Sound Design
 
@@ -31,10 +32,15 @@
 
 #### On the player:
 - When the player loses life and the lights of their antennas go out, an electrical noise is heard to indicate that energy is lost.
+
+****
+
 ### Character Design
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/scientist_concept.png)
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/cientifico.png)
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
+
+****
 
 ### Props Design
 ![](https://github.com/bymsa17/EMAX/blob/master/ConceptArt/concept_props_01.png)
