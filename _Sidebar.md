@@ -32,11 +32,11 @@
      - [Gameplay](https://github.com/bymsa17/EMAX/wiki/Interface#gameplay-hud)
      - [Flowchart](https://github.com/bymsa17/EMAX/wiki/Interface#flowchart)
 - [DESIGN](https://github.com/bymsa17/EMAX/wiki/Design)
-     - Level Design
-     - Sound Design
-     - Fx Design 
-     - Character Design
-     - Props Design
+     - [Level Design](https://github.com/bymsa17/EMAX/wiki/Design#level-design)
+     - [Fx Design](https://github.com/bymsa17/EMAX/wiki/Design#fx-design)
+     - [Sound Design](https://github.com/bymsa17/EMAX/wiki/Design#sound-design)
+     - [Character Design](https://github.com/bymsa17/EMAX/wiki/Design#character-design)
+     - [Props Design](https://github.com/bymsa17/EMAX/wiki/Design#props-design)
 - [FAQ's](https://github.com/bymsa17/EMAX/wiki/FAQ's)
 - [REFERENCES](https://github.com/bymsa17/EMAX/wiki/References)
      - [Idea](https://github.com/bymsa17/EMAX/wiki/References#in-reference-to-the-idea)
