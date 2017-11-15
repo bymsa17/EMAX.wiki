@@ -41,6 +41,15 @@ To overcome the level you will have:
 
 ****
 ### FEEDBACK
+#### Positivo
+* Hay elementos que al contacto te ayudar a pasar mas rapido o a saltar mas.
+
+#### Negative
+* There are elements that take away life from the contact.
+* There are cracks that kill you instantaneously if you fall for them.
+* The shadow will take you away progisivamente if you enter it partially.
+* The shadow kills you instantaneously if it absorbs you completely.
+
 
 ****
 
