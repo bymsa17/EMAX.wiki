@@ -38,6 +38,7 @@ The Geomex world has a different kind of substances that can hinder or favor you
 * **Mechanic Lubricant**: Use this speed boost to keep out the darkness, but do not fall!
 #### Bubbles
 * This bubbling chemical mixture will cause strange mutations in you. we advise you not to touch it... as a precaution.
+
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/ejemplo_barriles.png)
 ****
 
