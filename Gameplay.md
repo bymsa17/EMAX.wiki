@@ -1,4 +1,17 @@
 ### FLOW & MICROFLOW
+#### Flow
+The flow of the game consists of moving in lateral scroll and overcome the different platforms. Sometimes you will also have to use the special ability to solve blockage problems.
+
+The most important thing is to recover the different pieces of the portal that have been scattered throughout the different levels.
+
+To this is added that every time you manage to pass a screen you will be given an evolution in history.
+
+#### Microflow
+There are different types of microflow in Geomex:
+* Tense moments where the dark is close and you have to solve the passage of the way.
+* Puzzles full screen where you will be a while to get out of that space.
+* Cracks that apparently kill you but take you to the other side of the map.
+* Final moment of completion of the portal.
 
 ****
 
