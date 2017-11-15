@@ -7,12 +7,6 @@ The launch is scheduled for 2018.
 
 ***
 
-#### GENERAL CHARACTERISTICS
-
-
-
-***
-
 #### SYNOPSIS
 The story begins in the Doctor's laboratory Matirius who, in his scientific outburst of creating his secret and perfect workplace, opens a portal to a somewhat curious world. To avoid being exposed to dangers he decides to send his henchman Gex, which experiences a change when landing on the other side.
 
