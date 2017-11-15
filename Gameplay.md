@@ -41,8 +41,10 @@ To overcome the level you will have:
 
 ****
 ### FEEDBACK
-#### Positivo
-* Hay elementos que al contacto te ayudar a pasar mas rapido o a saltar mas.
+#### Positive
+* There are elements that help you to pass more quickly or jump more.
+* There are illuminated cracks where you can fall to follow the map.
+* When you obtain the piece of the portal you can pass the level.
 
 #### Negative
 * There are elements that take away life from the contact.
