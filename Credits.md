@@ -45,7 +45,7 @@ Thanks to:
 
 And to all the CEV for their teaching, companionship and their time.
 
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/logo-TALENTOS-EN-ACCION_CEV_logos-1.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/logo_CEV.png)
 ***
 
 
