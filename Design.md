@@ -12,35 +12,35 @@ Props Design
 
 ### Fx Design
 
-#### En el player:
-- Durante el gameplay la vida del player se muetra con iluminación en sus dos antenas, a medida que el player recibe daño estas luces parpadean hasta apagarse para indicar que se ha perdido esa vida. De esta forma, el player tiene tres vidas antes de morir definitivamente y tener que reiniciar la partida.
-- Además, el player reacliza una animación y se tiñe de rojo con un alpha para indicar este daño.
-- Cuando se activa la habilidad de cambio dimensional, la textura del player cambia por la del mundo exterior y se crea un aura azul de electricidad a su alrededor.  
+#### In the player:
+- During the gameplay, the player's life is illuminated with its two antennas, as the player receives damage, these lights flash until they are extinguished to indicate that this life has been lost. In this way, the player has three lives before finally dying and having to restart the game.
+- In addition, the player performs an animation and dyes red with an alpha to indicate this damage.
+- When the dimensional change ability is activated, the texture of the player changes to that of the outside world and a blue aura of electricity is created around it.
 
-#### En la interfaz:
-- Cuando la habilidad de cambio dimensional se ha cargado, se ve un destello verde alrededor de la carga para indicar que puede volver a usarse.
-- Cuando la oscuridad esta a una cierta distancia del player, los bordes de la pantalla se oscurecen y parpadean para dar un efecto de peligro al jugador.
-- Al obtener la pieza del portal, la pieza aparece en la interfaz con un pequeño destello de luz.
+#### In the interface:
+- When the dimensional change ability has been loaded, a green flash is seen around the charge to indicate that it can be reused.
+- When the darkness is at a certain distance from the player, the edges of the screen darken and blink to give an effect of danger to the player.
+- Upon obtaining the piece from the portal, the piece appears in the interface with a small flash of light.
 
-#### En el gameplay: 
-- La pieza del portal desprende un aura de luz hasta que es recogida por el player.
-- Cuando el player cruza el checkpoint, la luz de éste se enciende para indicar que ha sido activado.
+#### In the gameplay:
+- The portal piece gives off an aura of light until it is picked up by the player.
+- When the player crosses the checkpoint, the light of this one lights up to indicate that it has been activated.
 
 
 ### Sound Design
 
-#### En las pantallas de menús:
-- En la pantalla principal suena una música de tensión.
-- Durante todos los menús se escucha la misma música ambiental, al pasar el ratón por encima de los botones de opciones se escucha un sonido de selección.
-- En la pantalla de pausa no se escucha nada de música.
-- En la pantalla de rewards hay sonido al contar la puntuación y cuando se muestra la pieza del portal obtenida.
+#### In the menu screens:
+- On the main screen a tension-epic music plays.
+- The same ambient music is heard during all the menus, when you move the mouse over the option buttons you hear a selection sound.
+- There is no music heard in the pause screen.
+- In the rewards screen there is a sound when counting the score and when the piece of the obtained portal is shown.
 
-#### En el gameplay:
-- Cuando la oscuridad se acerca al player o cuando éste se encuentra en momentos de microflow (resolución de puzzles) suena una música más tensa.
-- Al finalizar el gameplay aparece la pantalla del diario donde hay sonido de escritura mientras se cuenta la historia, sonido de pasar pagina al finalizar la explicación y música tranquila.
+#### In the gameplay:
+- When darkness approaches the player or when it is in moments of microflow (puzzle solving) a more tense music sounds.
+- At the end of the gameplay appears the screen of the diary where there is a writing sound while the story is told, the sound of turning pages at the end of the explanation and quiet music.
 
-#### En el player:
-- Cuando el player pierde vida y las luces de sus antenas se apagan, se escucha un ruido de luz fundiéndose para indicar que se pierde energía.
+#### On the player:
+- When the player loses life and the lights of their antennas go out, an electrical noise is heard to indicate that energy is lost.
 
 
 
