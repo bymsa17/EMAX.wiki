@@ -20,7 +20,7 @@
      - [Feedback](https://github.com/bymsa17/EMAX/wiki/Gameplay#feedback)
      - [Rewards](https://github.com/bymsa17/EMAX/wiki/Gameplay#rewards)
      - [Levels](https://github.com/bymsa17/EMAX/wiki/Gameplay#levels)
-     - [Camera Sistem](https://github.com/bymsa17/EMAX/wiki/Gameplay#camera-system)
+     - [Camera System](https://github.com/bymsa17/EMAX/wiki/Gameplay#camera-system)
 - [CHARACTERS](https://github.com/bymsa17/EMAX/wiki/Characters)
      - [Characters and his progression](https://github.com/bymsa17/EMAX/wiki/Characters#characters-and-his-progression)
           - [Matirius](https://github.com/bymsa17/EMAX/wiki/Characters#matirius)
