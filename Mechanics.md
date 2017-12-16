@@ -9,10 +9,10 @@ The additional power, called Dimensional Change, consists of a momentary dimensi
 ****
 ### CONTROLS
 #### PC Controls
-**Walk** | **Run** | **Jump** | **Double Jump** | **Dimensional Change** | **Select** | **Pause** | 
+**Walk** | **Run** | **Jump** | **Dimensional Change** | **Select** | **Pause** | 
 ------------ | ------------- | ------------- | ------------ | ------------- | ------------ | ------------ |
-_A - D_ | _Shift+A - Shift+D_ | _W_ |  _WW_ |  _Left mouse_ | _Enter_ | _Esc_
-← - → |Alt+← - Alt+→ | ↑ |  ↑↑ | _Spacebar_  | _Left mouse_ |
+_A - D_ | _Shift+A - Shift+D_ | _W_ |  _Left mouse_ | _Enter_ | _Esc_
+← - → |Alt+← - Alt+→ | ↑ | _Spacebar_  | _Left mouse_ |
 
 
 
