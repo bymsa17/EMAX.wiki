@@ -24,7 +24,7 @@ _A - D_ | _Shift+A - Shift+D_ | _W_ |  _Left mouse_ | _Enter_ | _Esc_
 #### XBox Controller
 Here is an explanation of how to use the controls in the xbox control.
 
-To run you have to hold down the trigger while using the displacement buttons. To do the double jump you must press twice the jump button.
+To run you have to hold down the trigger while using the displacement buttons. 
 
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/xbox_controls.png)
 
