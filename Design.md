@@ -38,7 +38,9 @@
 ### Character Design
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/scientist_concept.png)
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/cientifico.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/thumbnails_character_02.png)
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/concept_character_01.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/thumbnails_rcharacter_01.png)
 
 ****
 
