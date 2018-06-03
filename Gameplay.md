@@ -82,7 +82,7 @@ To overcome the level you will have:
 ### LEVELS
 
 ##### Level 1
-![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/levelDesignMap.JPG)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/levelDesignMap02.jpg)
 
 
 ##### Level 2
