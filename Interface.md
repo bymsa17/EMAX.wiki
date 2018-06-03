@@ -1,6 +1,7 @@
 ## Title screen
 ![](https://github.com/bymsa17/EMAX/blob/master/Mockups/mockup_title_screen_01.png)
 ![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/TitleScreen.png)
+![](https://github.com/bymsa17/EMAX/blob/master/WikiResources/PantallaTitulo.JPG)
 
 ## Options screen
 ![](https://github.com/bymsa17/EMAX/blob/master/Mockups/mockup_options_screen_01.png)
